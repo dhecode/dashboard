@@ -1,2 +1,7 @@
-# dashboard
-My first years project which I couldn't upload earlier because I was new to git (using html and css )
+# Dashboard
+
+An early HTML and CSS mini-project implementing a static dashboard layout.
+
+## Running locally
+
+Open `index.html` in a browser.
